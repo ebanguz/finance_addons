@@ -4,11 +4,11 @@
     <field name="model">finance.transaction</field>
     <field name="arch" type="xml">
       <list>
-        <field name="date"/>
-        <field name="description"/>
-        <field name="amount"/>
-        <field name="transaction_type"/>
-        <field name="workspace_id"/>
+        <field name="date" />
+        <field name="description" />
+        <field name="amount" />
+        <field name="transaction_type" />
+        <field name="workspace_id" />
       </list>
     </field>
   </record>
@@ -20,13 +20,13 @@
       <form>
         <sheet>
           <group>
-            <field name="date"/>
-            <field name="workspace_id"/>
-            <field name="amount"/>
-            <field name="transaction_type"/>
-            <field name="category_id"/>
-            <field name="account_id"/>
-            <field name="description"/>
+            <field name="date" />
+            <field name="workspace_id" />
+            <field name="amount" />
+            <field name="transaction_type" />
+            <field name="category_id" />
+            <field name="account_id" />
+            <field name="description" />
           </group>
         </sheet>
       </form>
@@ -39,5 +39,10 @@
     <field name="view_mode">list,form</field>
   </record>
 
-  <menuitem id="menu_finance_transaction_action" name="Transacciones" parent="menu_finance_transactions" action="action_transaction"/>
+  <menuitem
+    id="menu_finance_transaction_action"
+    name="Transacciones"
+    parent="menu_finance_transactions"
+    action="action_transaction"
+  />
 </odoo>

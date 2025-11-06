@@ -1,49 +1,51 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version="1.0" encoding="UTF-8" ?>
 <odoo>
-    <record id="view_finance_recurring_income_list" model="ir.ui.view">
-        <field name="name">finance.recurring.income.list</field>
-        <field name="model">finance.recurring.income</field>
-        <field name="arch" type="xml">
-            <list string="Recurring Income">
-                <field name="name"/>
-                <field name="amount"/>
-<!--                <field name="next_date"/>-->
-<!--                <field name="frequency"/>-->
-<!--                <field name="bank_account_id"/>-->
-                <field name="active"/>
-            </list>
-        </field>
-    </record>
+  <record id="view_finance_recurring_income_list" model="ir.ui.view">
+    <field name="name">finance.recurring.income.list</field>
+    <field name="model">finance.recurring.income</field>
+    <field name="arch" type="xml">
+      <list string="Recurring Income">
+        <field name="name" />
+        <field name="amount" />
+        <!--                <field name="next_date"/>-->
+        <!--                <field name="frequency"/>-->
+        <!--                <field name="bank_account_id"/>-->
+        <field name="active" />
+      </list>
+    </field>
+  </record>
 
-    <record id="view_finance_recurring_income_form" model="ir.ui.view">
-        <field name="name">finance.recurring.income.form</field>
-        <field name="model">finance.recurring.income</field>
-        <field name="arch" type="xml">
-            <form string="Recurring Income">
-                <sheet>
-                    <group>
-                        <field name="name"/>
-                        <field name="amount"/>
-<!--                        <field name="frequency"/>-->
-<!--                        <field name="next_date"/>-->
-<!--                        <field name="bank_account_id"/>-->
-                        <field name="category_id"/>
-                        <field name="active"/>
-                    </group>
-                </sheet>
-            </form>
-        </field>
-    </record>
+  <record id="view_finance_recurring_income_form" model="ir.ui.view">
+    <field name="name">finance.recurring.income.form</field>
+    <field name="model">finance.recurring.income</field>
+    <field name="arch" type="xml">
+      <form string="Recurring Income">
+        <sheet>
+          <group>
+            <field name="name" />
+            <field name="amount" />
+            <!--                        <field name="frequency"/>-->
+            <!--                        <field name="next_date"/>-->
+            <!--                        <field name="bank_account_id"/>-->
+            <field name="category_id" />
+            <field name="active" />
+          </group>
+        </sheet>
+      </form>
+    </field>
+  </record>
 
-    <record id="action_finance_recurring_income" model="ir.actions.act_window">
-        <field name="name">Recurring Income</field>
-        <field name="res_model">finance.recurring.income</field>
-        <field name="view_mode">list,form</field>
-    </record>
+  <record id="action_finance_recurring_income" model="ir.actions.act_window">
+    <field name="name">Recurring Income</field>
+    <field name="res_model">finance.recurring.income</field>
+    <field name="view_mode">list,form</field>
+  </record>
 
-    <menuitem id="menu_finance_recurring_income"
-              name="Recurring Income"
-              parent="menu_finance_root"
-              action="action_finance_recurring_income"
-              sequence="40"/>
+  <menuitem
+    id="menu_finance_recurring_income"
+    name="Recurring Income"
+    parent="menu_finance_root"
+    action="action_finance_recurring_income"
+    sequence="40"
+  />
 </odoo>

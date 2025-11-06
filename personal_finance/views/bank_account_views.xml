@@ -4,9 +4,9 @@
     <field name="model">finance.bank.account</field>
     <field name="arch" type="xml">
       <list>
-        <field name="name"/>
-        <field name="account_number"/>
-        <field name="current_balance"/>
+        <field name="name" />
+        <field name="account_number" />
+        <field name="current_balance" />
       </list>
     </field>
   </record>
@@ -18,11 +18,11 @@
       <form>
         <sheet>
           <group>
-            <field name="name"/>
-            <field name="account_number"/>
-            <field name="account_type"/>
-            <field name="workspace_id"/>
-            <field name="currency_id"/>
+            <field name="name" />
+            <field name="account_number" />
+            <field name="account_type" />
+            <field name="workspace_id" />
+            <field name="currency_id" />
           </group>
         </sheet>
       </form>
@@ -35,5 +35,10 @@
     <field name="view_mode">list,form</field>
   </record>
 
-  <menuitem id="menu_finance_bank_account_action" name="Cuentas" parent="menu_finance_workspace" action="action_bank_account"/>
+  <menuitem
+    id="menu_finance_bank_account_action"
+    name="Cuentas"
+    parent="menu_finance_workspace"
+    action="action_bank_account"
+  />
 </odoo>

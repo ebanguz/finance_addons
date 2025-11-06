@@ -4,9 +4,9 @@
     <field name="model">finance.category</field>
     <field name="arch" type="xml">
       <list>
-        <field name="name"/>
-        <field name="type"/>
-        <field name="workspace_id"/>
+        <field name="name" />
+        <field name="type" />
+        <field name="workspace_id" />
       </list>
     </field>
   </record>
@@ -18,10 +18,10 @@
       <form>
         <sheet>
           <group>
-            <field name="name"/>
-            <field name="parent_id"/>
-            <field name="type"/>
-            <field name="workspace_id"/>
+            <field name="name" />
+            <field name="parent_id" />
+            <field name="type" />
+            <field name="workspace_id" />
           </group>
         </sheet>
       </form>
@@ -34,5 +34,10 @@
     <field name="view_mode">list,form</field>
   </record>
 
-  <menuitem id="menu_finance_category_action" name="Categorías" parent="menu_finance_workspace" action="action_category"/>
+  <menuitem
+    id="menu_finance_category_action"
+    name="Categorías"
+    parent="menu_finance_workspace"
+    action="action_category"
+  />
 </odoo>

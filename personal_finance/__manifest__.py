@@ -4,7 +4,7 @@
     "summary": "Gestión de finanzas personales - workspace, transacciones recurrentes, presupuestos",
     "category": "Accounting",
     "author": "Generated",
-    "website": "https://example.com",
+    "website": "https://www.linkedin.com/in/esteban-guzmán-almánzar-221459186/",
     "license": "AGPL-3",
     "depends": ["base"],
     "data": [
@@ -17,12 +17,12 @@
         "views/category_views.xml",
         "views/bank_account_views.xml",
         "views/transaction_views.xml",
-        'views/budget_views.xml',
-        'views/budget_line_views.xml',
-        'views/recurring_expense_views.xml',
-        'views/recurring_income_views.xml',
+        "views/budget_views.xml",
+        "views/budget_line_views.xml",
+        "views/recurring_expense_views.xml",
+        "views/recurring_income_views.xml",
     ],
     "installable": True,
     "application": True,
-    "auto_install": False
+    "auto_install": False,
 }

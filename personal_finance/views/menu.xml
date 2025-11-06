@@ -1,5 +1,9 @@
 <odoo>
-  <menuitem id="menu_finance_root" name="Finanzas"/>
-  <menuitem id="menu_finance_workspace" name="Workspaces" parent="menu_finance_root"/>
-  <menuitem id="menu_finance_transactions" name="Transacciones" parent="menu_finance_root"/>
+  <menuitem id="menu_finance_root" name="Finanzas" />
+  <menuitem id="menu_finance_workspace" name="Workspaces" parent="menu_finance_root" />
+  <menuitem
+    id="menu_finance_transactions"
+    name="Transacciones"
+    parent="menu_finance_root"
+  />
 </odoo>
