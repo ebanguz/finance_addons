@@ -6,6 +6,10 @@ _build/
 !.gitignore
 !.github
 !.mailmap
+!.pre-commit-config.yaml
+!.pylintrc
+!.pylintrc-mandatory
+!.ruff.toml
 # compiled python files
 *.py[co]
 __pycache__/
