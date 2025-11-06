@@ -1,4 +1,4 @@
-from odoo import fields, models
+from odoo import _, fields, models
 from odoo.exceptions import ValidationError
 
 
@@ -30,6 +30,6 @@ class FinanceBudgetWorkspace(models.Model):
         for rec in self:
             if rec.member_ids:
                 raise ValidationError(
-                    "No se puede eliminar un workspace con miembros asignados."
+                    _("No se puede eliminar un workspace con miembros asignados.")
                 )
         return super().unlink()

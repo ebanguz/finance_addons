@@ -1,4 +1,4 @@
-from odoo import api, fields, models
+from odoo import _, api, fields, models
 from odoo.exceptions import ValidationError
 
 
@@ -35,4 +35,4 @@ class FinanceTransaction(models.Model):
     def _check_amount(self):
         for rec in self:
             if rec.amount <= 0:
-                raise ValidationError("El monto debe ser mayor que 0")
+                raise ValidationError(_("El monto debe ser mayor que 0"))

@@ -1,10 +1,10 @@
 {
     "name": "Personal Finance (personal_finance)",
-    "version": "1.0.0",
+    "version": "18.0.1.0.0",
     "summary": "Gestión de finanzas personales - workspace, transacciones recurrentes, "
     "presupuestos",
     "category": "Accounting",
-    "author": "Generated",
+    "author": "Esteban Guzmán",
     "website": "https://www.linkedin.com/in/esteban-guzmán-almánzar-221459186/",
     "license": "AGPL-3",
     "depends": ["base"],
