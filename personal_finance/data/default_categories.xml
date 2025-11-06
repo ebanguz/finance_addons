@@ -1,0 +1,10 @@
+<odoo>
+  <record id="category_food" model="finance.category">
+    <field name="name">Comida</field>
+    <field name="type">expense</field>
+  </record>
+  <record id="category_salary" model="finance.category">
+    <field name="name">Salario</field>
+    <field name="type">income</field>
+  </record>
+</odoo>

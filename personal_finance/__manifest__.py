@@ -1,0 +1,28 @@
+{
+    "name": "Personal Finance (personal_finance)",
+    "version": "1.0.0",
+    "summary": "Gestión de finanzas personales - workspace, transacciones recurrentes, presupuestos",
+    "category": "Accounting",
+    "author": "Generated",
+    "website": "https://example.com",
+    "license": "AGPL-3",
+    "depends": ["base"],
+    "data": [
+        "security/security.xml",
+        "security/ir.model.access.csv",
+        "data/cron_jobs.xml",
+        "data/default_categories.xml",
+        "views/menu.xml",
+        "views/workspace_views.xml",
+        "views/category_views.xml",
+        "views/bank_account_views.xml",
+        "views/transaction_views.xml",
+        'views/budget_views.xml',
+        'views/budget_line_views.xml',
+        'views/recurring_expense_views.xml',
+        'views/recurring_income_views.xml',
+    ],
+    "installable": True,
+    "application": True,
+    "auto_install": False
+}

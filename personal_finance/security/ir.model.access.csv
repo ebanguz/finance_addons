@@ -1,0 +1,10 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_finance_workspace,access_finance_workspace,model_finance_budget_workspace,base.group_user,1,1,1,1
+access_finance_category,access_finance_category,model_finance_category,base.group_user,1,1,1,1
+access_finance_transaction,access_finance_transaction,model_finance_transaction,base.group_user,1,1,1,1
+access_finance_bank_account,access_finance_bank_account,model_finance_bank_account,base.group_user,1,1,1,1
+access_finance_recurring_expense,access_finance_recurring_expense,model_finance_recurring_expense,base.group_user,1,1,1,1
+access_finance_recurring_income,access_finance_recurring_income,model_finance_recurring_income,base.group_user,1,1,1,1
+access_finance_budget_line,access_finance_budget_line,model_finance_budget_line,base.group_user,1,1,1,1
+access_finance_audit_log,access_finance_audit_log,model_finance_audit_log,base.group_system,1,0,0,0
+access_finance_tag,access_finance_tag,model_finance_tag,base.group_user,1,1,1,1
