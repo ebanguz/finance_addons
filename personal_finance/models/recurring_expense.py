@@ -23,7 +23,8 @@ class FinanceRecurringExpense(models.Model):
     active = fields.Boolean(default=True)
 
     def generate_transactions(self, date_from, date_to):
-        # Simple generator: create one transaction per month in interval for monthly recurrence
+        # Simple generator: create one transaction per month in interval for monthly
+        # recurrence
         created = self.env["finance.transaction"]
         current = date_from
         while current <= date_to:

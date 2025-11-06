@@ -1,7 +1,8 @@
 {
     "name": "Personal Finance (personal_finance)",
     "version": "1.0.0",
-    "summary": "Gestión de finanzas personales - workspace, transacciones recurrentes, presupuestos",
+    "summary": "Gestión de finanzas personales - workspace, transacciones recurrentes, "
+    "presupuestos",
     "category": "Accounting",
     "author": "Generated",
     "website": "https://www.linkedin.com/in/esteban-guzmán-almánzar-221459186/",
