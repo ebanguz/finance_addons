@@ -14,7 +14,6 @@
         "data/cron_jobs.xml",
         "data/default_categories.xml",
         "views/menu.xml",
-        "views/workspace_views.xml",
         "views/category_views.xml",
         "views/bank_account_views.xml",
         "views/transaction_views.xml",

@@ -34,11 +34,4 @@
     <field name="res_model">finance.bank.account</field>
     <field name="view_mode">list,form</field>
   </record>
-
-  <menuitem
-    id="menu_finance_bank_account_action"
-    name="Cuentas"
-    parent="menu_finance_workspace"
-    action="action_bank_account"
-  />
 </odoo>

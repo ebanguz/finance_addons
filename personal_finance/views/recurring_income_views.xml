@@ -40,12 +40,4 @@
     <field name="res_model">finance.recurring.income</field>
     <field name="view_mode">list,form</field>
   </record>
-
-  <menuitem
-    id="menu_finance_recurring_income"
-    name="Recurring Income"
-    parent="menu_finance_root"
-    action="action_finance_recurring_income"
-    sequence="40"
-  />
 </odoo>

@@ -1,9 +1,33 @@
 <odoo>
-  <menuitem id="menu_finance_root" name="Finanzas" />
-  <menuitem id="menu_finance_workspace" name="Workspaces" parent="menu_finance_root" />
+  <menuitem id="menu_finance_root" name="Finance" />
+
   <menuitem
     id="menu_finance_transactions"
-    name="Transacciones"
+    name="Transactions"
+    action="action_transaction"
     parent="menu_finance_root"
+  />
+
+  <menuitem
+    id="menu_finance_budgets"
+    name="Budgets"
+    parent="menu_finance_root"
+    action="action_finance_budgets"
+  />
+
+  <!-- MENÚ -->
+
+  <menuitem
+    id="menu_finance_bank_account_action"
+    name="Accounts"
+    parent="menu_finance_root"
+    action="action_bank_account"
+  />
+
+  <menuitem
+    id="menu_finance_category_action"
+    name="Categories"
+    parent="menu_finance_root"
+    action="action_category"
   />
 </odoo>
